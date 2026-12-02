@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { ChangeDetectionStrategy, Component, computed, inject, signal, type OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { SPACE_COLORS, isEntry, normalizeEntry, uuidv7, type Entry, type Person, type Settings, type SiteRule, type Space, type VaultRecord } from '@keyme/models';

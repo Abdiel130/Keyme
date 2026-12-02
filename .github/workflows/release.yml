@@ -1,0 +1,50 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  # Antes de publicar, el mismo control de calidad que CI: si falla, no hay release.
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: El tag coincide con la versión
+        run: |
+          want="v$(node -p 'require("./apps/web/package.json").version')"
+          if [ "$GITHUB_REF_NAME" != "$want" ]; then
+            echo "El tag $GITHUB_REF_NAME no coincide con apps/web/package.json ($want). Usa ./up-version.sh." >&2
+            exit 1
+          fi
+          grep -q "^## \[${want#v}\]" CHANGELOG.md || { echo "CHANGELOG.md no tiene la sección [${want#v}]." >&2; exit 1; }
+      - run: npm ci --no-audit --no-fund
+      - run: npm test -w @keyme/crypto -w @keyme/models
+      - run: npm run build -w @keyme/web
+
+  release:
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Notas desde CHANGELOG.md
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          awk -v v="$v" '
+            $0 ~ "^## \\[" v "\\]" { on = 1; next }
+            on && /^## \[/ { exit }
+            on { print }
+          ' CHANGELOG.md > notes.md
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release create "$GITHUB_REF_NAME" --title "Keyme $GITHUB_REF_NAME" --notes-file notes.md --verify-tag

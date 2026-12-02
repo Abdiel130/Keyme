@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 /**
  * Modelo de datos de Keyme. Todo esto vive DENTRO del JSON cifrado de cada
  * elemento: el servidor no ve ninguno de estos campos.

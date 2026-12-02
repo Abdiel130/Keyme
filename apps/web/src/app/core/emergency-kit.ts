@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 /**
  * Kit de emergencia: PDF con instrucciones y un recuadro para escribir la
  * contraseña maestra A MANO. Nunca incluye la contraseña ni llaves.

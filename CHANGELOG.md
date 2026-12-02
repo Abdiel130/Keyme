@@ -7,6 +7,44 @@ y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-02
+
+Keyme ahora es software libre bajo la GPL v3 y está listo para recibir
+aportes. Cualquiera puede usarlo, estudiarlo y modificarlo, pero las
+versiones modificadas que se distribuyan deben seguir siendo libres. Hay una
+guía para contribuir, un código de conducta y una vía privada para reportar
+fallas de seguridad. Cada cambio pasa por pruebas automáticas antes de
+integrarse y cada versión publica sus notas a partir de este changelog.
+
+### Added
+- **Guía para contribuir**: explica cómo preparar el entorno, correr las
+  pruebas y qué conviene platicar en un issue antes de enviar código.
+- **Acuerdo de contribución (CLA)**: quien aporta conserva el copyright de
+  su trabajo y lo acepta con un solo comentario en su primer PR; un bot lo
+  pide y lleva el registro de firmas.
+- **Código de conducta** basado en el Contributor Covenant, con un canal
+  privado para reportar incidentes.
+- **Plantillas para issues y PRs**: formularios para reportar errores o
+  proponer mejoras que recuerdan no pegar contraseñas ni datos del vault, y
+  que mandan las fallas de seguridad por la vía privada.
+- **Pruebas automáticas en cada cambio**: crypto, modelos, la PWA, la API
+  con su formato y las imágenes Docker se verifican en cada push y PR.
+- **Versiones publicadas solas**: al etiquetar una versión se confirma que
+  coincide con la de la app y que tiene su sección en el changelog, se
+  vuelven a correr las pruebas y se publica con estas notas.
+- **Dependencias al día**: avisos semanales de actualizaciones de npm,
+  Composer y Docker, con Angular agrupado en un solo cambio.
+
+### Changed
+- **Licencia GPL v3**: Keyme deja la licencia MIT. Las versiones
+  modificadas que se distribuyan deben compartir su código bajo la misma
+  licencia, y los forks deben usar otro nombre para no confundirse con la
+  versión oficial.
+- **Política de seguridad más clara**: indica cómo reportar una
+  vulnerabilidad en privado, qué datos incluir, en cuánto tiempo hay
+  respuesta, qué versiones reciben correcciones y qué tipo de fallas
+  interesan más.
+
 ## [1.5.0] - 2026-11-16
 
 Casi todas tus cuentas ya tienen su logo: además de los logos de la app se

@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    labels: [dependencias]
+    groups:
+      angular:
+        patterns: ["@angular/*", "@angular-devkit/*"]
+  - package-ecosystem: composer
+    directory: /apps/api
+    schedule: { interval: weekly }
+    labels: [dependencias]
+  - package-ecosystem: docker
+    directories: [/apps/api, /infra/nginx]
+    schedule: { interval: weekly }
+    labels: [dependencias]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    labels: [dependencias]

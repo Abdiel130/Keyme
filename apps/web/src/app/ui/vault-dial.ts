@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 
 /** El "dial" de la bóveda: gira mientras Argon2id deriva la llave. */

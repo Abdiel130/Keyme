@@ -1,5 +1,8 @@
 <?php
 
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
+
 namespace App\Services;
 
 use Illuminate\Support\Facades\Http;
@@ -446,7 +449,7 @@ class FaviconFetcher
 
     private function attr(string $tag, string $name): ?string
     {
-        return preg_match('/\b'.$name.'\s*=\s*("([^"]*)"|\'([^\']*)\'|([^\s>]+))/i', $tag, $m) ? ($m[2] ?? '') . ($m[3] ?? '') . ($m[4] ?? '') : null;
+        return preg_match('/\b'.$name.'\s*=\s*("([^"]*)"|\'([^\']*)\'|([^\s>]+))/i', $tag, $m) ? ($m[2] ?? '').($m[3] ?? '').($m[4] ?? '') : null;
     }
 
     private function absolute(string $href, string $base): ?string

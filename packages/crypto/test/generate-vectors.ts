@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 // Genera test/vectors.json. Solo se corre una vez por versión de formato:
 // si este archivo cambia, se rompió la compatibilidad con vaults existentes.
 import { writeFileSync } from 'node:fs';

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { signal } from '@angular/core';
 import type { ZxcvbnFactory } from '@zxcvbn-ts/core';
 

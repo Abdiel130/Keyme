@@ -2,9 +2,9 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "laravel/laravel",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
-    "license": "MIT",
+    "description": "API de Keyme: guarda y sincroniza bloques cifrados del vault.",
+    "keywords": ["keyme", "password-manager", "zero-knowledge"],
+    "license": "GPL-3.0-only",
     "require": {
         "php": "^8.3",
         "laravel/framework": "^13.17",

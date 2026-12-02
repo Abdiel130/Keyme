@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 /// <reference lib="webworker" />
 /**
  * Worker de cifrado. La Vault Key vive SOLO aquí: el hilo principal manda

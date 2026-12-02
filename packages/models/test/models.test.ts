@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { describe, expect, it } from 'vitest';
 import * as m from '../src/index';
 

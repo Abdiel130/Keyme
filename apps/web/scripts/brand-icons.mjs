@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 // Builds src/app/ui/brands.data.ts from simple-icons (CC0).
 //
 // Brand logos ship inside the app on purpose: fetching favicons from a

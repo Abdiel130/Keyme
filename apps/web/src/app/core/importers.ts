@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 /**
  * Importadores. Todo corre en el navegador: el archivo en claro nunca sale
  * de este dispositivo; solo viajan los blobs ya cifrados.

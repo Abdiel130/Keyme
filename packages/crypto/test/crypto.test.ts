@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { beforeAll, describe, expect, it } from 'vitest';
 import * as k from '../src/index';
 import vectors from './vectors.json';

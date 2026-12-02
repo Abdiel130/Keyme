@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { ChangeDetectionStrategy, Component, computed, inject, input, signal } from '@angular/core';
 import { iconDomain, type Entry, type IconStyle } from '@keyme/models';
 import { Brands, inkFor, type Brand } from '../core/brands';

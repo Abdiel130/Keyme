@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { Injectable, computed, effect, inject, signal } from '@angular/core';
 import { KIND_LABELS, fuzzyScore, isEntry, searchText, serviceKey, serviceName, type Entry, type EntryKind } from '@keyme/models';
 import { VaultStore } from './vault.store';

@@ -192,5 +192,17 @@ Ver [SECURITY.md](SECURITY.md), [docs/security.md](docs/security.md) y [docs/for
 
 ## Licencia y versión
 
-- Licencia: [MIT](LICENSE).
-- Versión actual: **1.5.0** (Ver [CHANGELOG.md](CHANGELOG.md) para más detalles).
+Copyright (C) 2026 Abdiel Chávez.
+
+Keyme es software libre bajo la [GNU General Public License v3.0](LICENSE)
+(GPL-3.0-only): puedes usarlo, estudiarlo, modificarlo y redistribuirlo, y
+cualquier versión modificada que distribuyas debe seguir siendo GPL con su código
+fuente disponible. El autor conserva el copyright del proyecto; las
+contribuciones se reciben bajo el [CLA](CLA.md), que permite al autor ofrecer
+el proyecto también bajo otras licencias. Ver [CONTRIBUTING.md](CONTRIBUTING.md)
+y, para reportar fallas de seguridad, [SECURITY.md](SECURITY.md).
+
+El nombre "Keyme" identifica a este proyecto; los forks deben usar un nombre
+distinto para no confundirse con la versión oficial.
+
+- Versión actual: **1.5.1** (Ver [CHANGELOG.md](CHANGELOG.md) para más detalles).

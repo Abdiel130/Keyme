@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { Injectable, computed, effect, inject, signal, untracked } from '@angular/core';
 import { baseDomain, hostOf, type Entry } from '@keyme/models';
 import { Api, type BreachedSite } from './api';

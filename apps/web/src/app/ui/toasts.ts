@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { Toasts } from '../core/toasts';
 import { Icon } from './icon';

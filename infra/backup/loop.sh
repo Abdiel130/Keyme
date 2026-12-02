@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Abdiel Chávez
 # Respaldo diario: pg_dump (formato custom) + tar de adjuntos. Todo lo que hay
 # dentro ya está cifrado en el cliente; aun así, guarda los respaldos fuera de
 # esta máquina (regla 3-2-1: ver README).

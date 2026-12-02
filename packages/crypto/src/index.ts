@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 /**
  * Núcleo criptográfico de Keyme (formato v1). Ver docs/security.md y docs/format.md.
  *

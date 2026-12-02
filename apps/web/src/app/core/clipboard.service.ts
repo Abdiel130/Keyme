@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { Injectable, inject } from '@angular/core';
 import { VaultStore } from './vault.store';
 import { Toasts } from './toasts';

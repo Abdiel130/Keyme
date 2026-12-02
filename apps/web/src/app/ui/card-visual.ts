@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { ChangeDetectionStrategy, Component, ElementRef, computed, inject, input, output, signal } from '@angular/core';
 import { cardKindLabel, digitsOnly, formatCard, type CardEntry } from '@keyme/models';
 import { Brands, hueOf, inkFor } from '../core/brands';

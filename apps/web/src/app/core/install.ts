@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { Injectable, computed, signal } from '@angular/core';
 
 /** Evento no estándar de Chromium (Chrome, Edge, Samsung Internet). */

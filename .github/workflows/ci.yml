@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    name: Crypto, modelos y PWA
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Pruebas de crypto y modelos
+        run: npm test -w @keyme/crypto -w @keyme/models
+      - name: Compilar la PWA
+        run: npm run build -w @keyme/web
+      - name: Scripts de shell
+        run: bash -n up.sh up-version.sh
+
+  api:
+    name: API
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: keyme_test
+          POSTGRES_USER: keyme
+          POSTGRES_PASSWORD: keyme
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U keyme -d keyme_test"
+          --health-interval 3s --health-timeout 3s --health-retries 40
+    env:
+      DB_HOST: 127.0.0.1
+      DB_PORT: 5432
+      DB_USERNAME: keyme
+      DB_PASSWORD: keyme
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.5"
+          extensions: pdo_pgsql, sodium
+          coverage: none
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - name: Formato (Pint)
+        run: vendor/bin/pint --test
+      - name: Pruebas
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+          php artisan test
+
+  docker:
+    name: Imágenes Docker
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: API
+        run: docker build --target base -t keyme-api apps/api
+      - name: PWA (nginx)
+        run: docker build -f infra/nginx/Dockerfile -t keyme-web .

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { DestroyRef, Injectable, effect, inject, signal } from '@angular/core';
 import { SwUpdate } from '@angular/service-worker';
 import pkg from '../../../package.json';

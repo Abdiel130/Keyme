@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { ChangeDetectionStrategy, Component, inject, input, signal } from '@angular/core';
 import { InstallPrompt } from '../core/install';
 import { Icon } from './icon';

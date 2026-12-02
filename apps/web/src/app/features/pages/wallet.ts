@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { DOC_LABELS, digitsOnly, walletOrder, type CardEntry, type DocumentEntry, type LoginEntry } from '@keyme/models';

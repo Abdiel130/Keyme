@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
 import { inject } from '@angular/core';

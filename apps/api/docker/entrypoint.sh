@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Abdiel Chávez
 # Entrypoint de keyme-api (y del programador de tareas, que usa la misma imagen).
 set -e
 cd /var/www/html

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import type { GeneratorRule } from '@keyme/models';
 import { WORDS_ES } from './wordlist.es';
 

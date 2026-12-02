@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Abdiel Chávez
 import { Injectable } from '@angular/core';
 import type { KdfParams, KeymeExport } from '@keyme/crypto';
 import type { KeyMaterial, WorkerRequest, WorkerResponse } from './crypto.protocol';

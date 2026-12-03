@@ -42,7 +42,7 @@
     "@angular/cli": "^22.2.4",
     "@angular/compiler-cli": "^22.2.0",
     "@types/qrcode": "^1.5.6",
-    "fake-indexeddb": "^6.2.5",
+    "fake-indexeddb": "^6.2.8",
     "jsdom": "^30.0.0",
     "prettier": "^3.8.1",
     "simple-icons": "^16.36.0",

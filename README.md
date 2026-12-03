@@ -205,4 +205,4 @@ y, para reportar fallas de seguridad, [SECURITY.md](SECURITY.md).
 El nombre "Keyme" identifica a este proyecto; los forks deben usar un nombre
 distinto para no confundirse con la versión oficial.
 
-- Versión actual: **1.5.1** (Ver [CHANGELOG.md](CHANGELOG.md) para más detalles).
+- Versión actual: **1.5.2** (Ver [CHANGELOG.md](CHANGELOG.md) para más detalles).

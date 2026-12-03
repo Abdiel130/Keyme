@@ -4,7 +4,7 @@
 // Copyright (C) 2026 Abdiel Chávez
 
 return [
-    'version' => env('KEYME_VERSION', '1.5.1'),
+    'version' => env('KEYME_VERSION', '1.5.2'),
 
     // Lo genera ./up.sh --setup; solo sirve para crear el vault la primera vez.
     'setup_token' => env('KEYME_SETUP_TOKEN', ''),

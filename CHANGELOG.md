@@ -7,6 +7,22 @@ y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+## [1.5.2] - 2026-12-02
+
+Firmar el acuerdo de contribución ahora toma un clic: en su primer PR, quien
+aporta recibe un enlace, entra con su cuenta de GitHub y acepta, sin tener
+que escribir una frase exacta en un comentario. La revisión de firmas ya no
+depende de un workflow que GitHub empezó a bloquear en repos públicos, así
+que los PRs no se quedan atorados esperando un check que nunca llega.
+
+### Changed
+- **Firma del CLA con CLA Assistant**: el bot deja un enlace en el primer
+  PR y se firma una sola vez con la cuenta de GitHub. El mantenedor y los
+  bots, como Dependabot, quedan exentos.
+- **PRs que ya no se atoran**: el check del CLA lo reporta un servicio
+  externo y mantenido, en lugar de un workflow que GitHub ahora restringe
+  por seguridad y que dejaba los PRs bloqueados.
+
 ## [1.5.1] - 2026-12-02
 
 Keyme ahora es software libre bajo la GPL v3 y está listo para recibir

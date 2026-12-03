@@ -7,8 +7,9 @@ ideas, mejorar la documentación o enviar código.
 
 - Para cambios grandes (un tipo de elemento nuevo, cambios al formato cifrado o
   a la API) abre primero un issue para acordar el enfoque.
-- Para integrar un PR necesitas firmar el [CLA](CLA.md). En tu primer PR un bot te
-  lo pedirá; firmas comentando: `He leído el CLA y acepto sus términos.`
+- Para integrar un PR necesitas firmar el [CLA](CLA.md). En tu primer PR el bot
+  de CLA Assistant te deja un enlace: entras con tu cuenta de GitHub y aceptas.
+  Se firma una sola vez.
 - Sigue el [código de conducta](CODE_OF_CONDUCT.md).
 - Las fallas de seguridad **no** van en issues: sigue [SECURITY.md](SECURITY.md).
 

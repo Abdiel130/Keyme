@@ -2,7 +2,7 @@
 # Etiqueta flotante de 8.5: `./up.sh --update` (build --pull) trae cada parche
 # nuevo sin editar este archivo. El piso de abajo evita que una imagen vieja en
 # caché vuelva a entrar.
-FROM php:8.5-fpm-alpine AS base
+FROM php:8.6-fpm-alpine AS base
 
 # 8.5.12 corrige PHP2Shell (CVE-2026-109618, CVE-2026-109619).
 ARG PHP_MIN_VERSION=8.5.12
